@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 330" role="img" aria-labelledby="title desc">
+<title id="title">ScopeProof synthetic benchmark</title>
+<desc id="desc">256,000 source rows, 24,000 BOQ positions, 12,000 uncovered positions, 8,000 sent to manual review.</desc>
+<defs><linearGradient id="grad"><stop stop-color="#172018"/><stop offset="1" stop-color="#354834"/></linearGradient></defs>
+<rect width="1024" height="330" rx="19" fill="url(#grad)"/>
+<g font-family="system-ui,sans-serif">
+<text x="38" y="49" fill="#c6f178" font-weight="700" font-size="15" letter-spacing="2">SCOPEPROOF / SYNTHETIC BENCHMARK</text>
+<text x="38" y="102" fill="#f1f7ed" font-weight="700" font-size="42">Work completed. Coverage verified?</text>
+<text x="38" y="137" fill="#d2ddcd" font-size="17">BOQ baseline → field records → approved revisions → reproducible evidence</text>
+<g fill="#1e2c20" stroke="#567151">
+<rect x="38" y="169" width="225" height="88" rx="11"/><rect x="279" y="169" width="225" height="88" rx="11"/>
+<rect x="520" y="169" width="225" height="88" rx="11"/><rect x="761" y="169" width="225" height="88" rx="11"/>
+</g>
+<g fill="#f1f7ed" font-weight="700" font-size="30">
+<text x="55" y="205">256 000</text><text x="296" y="205">24 000</text><text x="537" y="205">12 000</text><text x="778" y="205">8 000</text>
+</g>
+<g fill="#cfddcc" font-size="15">
+<text x="55" y="235">input rows</text><text x="296" y="235">BOQ positions</text><text x="537" y="235">uncovered positions</text><text x="778" y="235">positions for review</text>
+</g>
+<text x="38" y="301" fill="#c6f178" font-size="16">Single-machine reconciliation: 3.939 s · 24 000 exact repeats deduplicated</text>
+</g></svg>

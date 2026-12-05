@@ -1,0 +1,29 @@
+{
+  "synthetic": true,
+  "input_rows": 256000,
+  "exact_work_duplicates": 24000,
+  "actual": {
+    "items": 24000,
+    "covered": 4000,
+    "uncovered": 12000,
+    "review": 8000,
+    "uncovered_value_minor": 2400000000
+  },
+  "expected": {
+    "items": 24000,
+    "covered": 4000,
+    "uncovered": 12000,
+    "review": 8000,
+    "uncovered_value_minor": 2400000000
+  },
+  "files_bytes": 12537553,
+  "seconds": {
+    "generate": 0.253,
+    "reconcile": 3.939,
+    "replay_and_compare": 3.922
+  },
+  "verified": [
+    "independent closed-form oracle",
+    "identical report on complete replay"
+  ]
+}
