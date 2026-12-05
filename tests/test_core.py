@@ -123,14 +123,14 @@ class CoreTest(unittest.TestCase):
         result=run("report","--inputs",self.root,"--as-of",AS_OF,
                    "--json",data,"--html",html,"--csv",csvfile)
         self.assertEqual(0,result.returncode,result.stderr)
-        self.assertEqual(1,json.loads(data.read_text())["summary"]["uncovered"])
-        self.assertIn("SCOPEPROOF",html.read_text())
-        self.assertIn("uncovered_value_minor",csvfile.read_text())
+        self.assertEqual(1,json.loads(data.read_text(encoding="utf-8"))["summary"]["uncovered"])
+        self.assertIn("SCOPEPROOF",html.read_text(encoding="utf-8"))
+        self.assertIn("uncovered_value_minor",csvfile.read_text(encoding="utf-8"))
         pack=self.root/"pack.json"
         result=run("evidence","--inputs",self.root,"--as-of",AS_OF,"--project","P","--item","I","--json",pack)
         self.assertEqual(0,result.returncode,result.stderr)
         self.assertEqual(0,run("verify","--inputs",self.root,"--pack",pack).returncode)
-        pack.write_text(pack.read_text().replace('"currency": "RUB"','"currency": "USD"'))
+        pack.write_text(pack.read_text(encoding="utf-8").replace('"currency": "RUB"','"currency": "USD"'),encoding="utf-8")
         self.assertEqual(1,run("verify","--inputs",self.root,"--pack",pack).returncode)
         result=run("report","--inputs",self.root,"--as-of",AS_OF,"--json",self.root/"work.csv")
         self.assertEqual(2,result.returncode,result.stderr)
